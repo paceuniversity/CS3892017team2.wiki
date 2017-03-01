@@ -23,15 +23,13 @@ Our app is a strategy game app where the user would be able to choose a dynasty 
 #**Product Backlog**  
     
 #**Architecture & Design**  
-
+[Architecture $ Design](https://github.com/paceuniversity/CS3892017team2/wiki/Idea-Proposal)  
 #**Content**   
-  
+[Content](https://github.com/paceuniversity/CS3892017team2/wiki/Content)  
 #**Sprint 1/2/3**  
 #**Process Desciption**  
 #**Communications**
         
 
 #**Tools**
-Android Studio  
-GitHub  
-Git
+[Tools](https://github.com/paceuniversity/CS3892017team2/wiki/Tools)  
