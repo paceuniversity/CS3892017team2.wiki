@@ -19,5 +19,6 @@ Our app is a strategy game app where the user would be able to choose a dynasty 
 https://docs.google.com/document/d/1rasJM5hQojNJb8jS7z45TdUaJlM6pm2s19BKTL-00mA/edit?ts=58b60961  
   
 #**Tools**
-Android Studio
-GitHub
+Android Studio  
+GitHub  
+Git
