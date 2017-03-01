@@ -1,5 +1,5 @@
 #**Ideal Proposal Link:**  
-https://docs.google.com/document/d/1rasJM5hQojNJb8jS7z45TdUaJlM6pm2s19BKTL-00mA/edit?ts=58b60961  
+Has Pictures: https://docs.google.com/document/d/1rasJM5hQojNJb8jS7z45TdUaJlM6pm2s19BKTL-00mA/edit?ts=58b60961  
 ##**What is the name of the app you want to develop? (Tentative name)**   
 * DynastyEmpire   
 * 发现中国 (Fāxiàn Zhōngguó/Discover China)   
@@ -34,7 +34,7 @@ Users will have a fun, enjoyable experience.
 * Creating visuals for the app  
 * Database work
 
-##*What similar apps exist on the market? (at least 5 apps with links and descriptions)*
+##**What similar apps exist on the market? (at least 5 apps with links and descriptions)**
 
 1. Mafia Empires: City of Crime   
    https://play.google.com/store/apps/details?id=com.Farbflut.MafiaEmpire&hl=en
