@@ -1,2 +1,0 @@
-#**Description**   
-Our app is a strategy game app where the user would be able to choose a dynasty and build a military based on the technology available at the time. There would be an in-game economy where you would be able to buy and train troops for missions to progress within the game. The game would include minimal static visuals to improve users' experience.
