@@ -20,8 +20,8 @@ Our app is a strategy game app where the user would be able to choose a dynasty 
 [Idea Proposal](https://github.com/paceuniversity/CS3892017team2/wiki/Idea-Proposal)  
 #**Calendar**    
 
-#**Product Backlog**  
-    
+#**Product Backlog**   
+[Product Backlog](https://docs.google.com/spreadsheets/d/1JOYwoP6pp1uSlKXqrgnDI5vtJZM-EG_XMCpk-HUBLVM/edit#gid=8)
 #**Architecture & Design**  
 [Architecture $ Design](https://github.com/paceuniversity/CS3892017team2/wiki/Idea-Proposal)  
 #**Content**   
