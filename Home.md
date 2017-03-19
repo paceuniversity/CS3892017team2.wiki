@@ -21,7 +21,7 @@ Our app is a strategy game app where the user would be able to choose a dynasty 
 # **Calendar**    
 
 # **Product Backlog**    
-Requirements Exercise  
+[Requirements Exercise](https://docs.google.com/document/d/1wT8Xouv_vPHx95yVuQ2LaHNCZ9itmk-9I8B7BwKSlQw/edit?ts=58b9e13f#)  
 [Product Backlog](https://docs.google.com/spreadsheets/d/1JOYwoP6pp1uSlKXqrgnDI5vtJZM-EG_XMCpk-HUBLVM/edit#gid=8)  
 Feedback (https://github.com/paceuniversity/CS3892017team2/wiki/Feedback)  
 # **Architecture & Design**  
