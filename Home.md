@@ -32,7 +32,8 @@ Feedback (https://github.com/paceuniversity/CS3892017team2/wiki/Feedback)
 # **Process Description**  
 # **Communications**  
 * Text Messages  
-* Slack
+* Slack  
+* Skype
 # **Tools**  
 * Android Studio  
 * GitHub
