@@ -1,4 +1,5 @@
 Communications
 
 * Slack
-* Messenger
+* Text Messages  
+* Skype 
