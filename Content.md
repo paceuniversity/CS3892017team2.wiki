@@ -1,6 +1,6 @@
 Content
 
-Dynasties (potential, choose 4):
+Dynasties:
 * Ming
 * Yuan
 * Sui
