@@ -3,4 +3,5 @@
 
 
 # **Demo Interface**
-[[image/demo.png]]
+[[image/demo.png]]   
+Coin Icon made by madebyoliver from www.flaticon.com 
