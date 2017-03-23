@@ -28,7 +28,8 @@ Our app is a strategy game app where the user would be able to choose a dynasty 
 [Architecture & Design](https://github.com/paceuniversity/CS3892017team2/wiki/Architecture-&-Design)  
 # **Content**   
 [Content](https://github.com/paceuniversity/CS3892017team2/wiki/Content)  
-# **Sprint 1/2/3**  
+# **Sprint 1/2/3**   
+[Sprint 1](https://docs.google.com/spreadsheets/d/1UV_Y10HtjJ61hHLvcY7FHpbL_0duBfL3q6bLj9mcKJQ/edit#gid=0) 
 # **Process Description**  
 # **Communications**  
 * Text Messages  
