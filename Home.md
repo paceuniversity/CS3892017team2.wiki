@@ -30,7 +30,8 @@ Our app is a strategy game app where the user would be able to choose a dynasty 
 [Content](https://github.com/paceuniversity/CS3892017team2/wiki/Content)  
 # **Sprint 1/2/3**   
 [Sprint 1](https://docs.google.com/spreadsheets/d/1UV_Y10HtjJ61hHLvcY7FHpbL_0duBfL3q6bLj9mcKJQ/edit?usp=sharing)   
-[Scrum 1](https://docs.google.com/document/d/1CnqAll_MrBnerVQ5eb0Rj6f1LAfhPQziZ82ID--lj_E/edit?usp=sharing)
+[Scrum 1](https://docs.google.com/document/d/1CnqAll_MrBnerVQ5eb0Rj6f1LAfhPQziZ82ID--lj_E/edit?usp=sharing)  
+[Scrum 2](https://docs.google.com/document/d/1Dg1UrGuLOS2Xs9mREH3pxL2GQXNGCjYBydiQjlgauYQ/edit?usp=sharing)
 # **Process Description**  
 # **Communications**  
 * Text Messages  
