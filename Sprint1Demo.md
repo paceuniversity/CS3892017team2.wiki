@@ -1,6 +1,6 @@
 # **Demo**
 * Status of software to be developed - summary
-* Icon of the app
+* Icon of the app       
 [[image/applogo.png]] 
 * Video demo of the application
 * APK, link or equivalent 
