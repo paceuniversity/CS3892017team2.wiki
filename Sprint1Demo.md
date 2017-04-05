@@ -2,7 +2,7 @@
 * Status of software to be developed - summary
 * Icon of the app       
 [[image/applogo.png]] 
-* Video demo of the application(https://drive.google.com/file/d/0B8mu2R8Uw7dxNmViS19tS2tSTHc/view)
+* Video demo of the application
 * APK, link or equivalent 
 * [3-5 screenshots]  
  
