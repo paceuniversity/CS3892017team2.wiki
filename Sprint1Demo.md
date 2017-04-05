@@ -6,7 +6,7 @@
 * 3-5 screenshots
 
 # **Retrospective**
-* Spring Goals*
+* Spring Goals *
     * Predominantly research all of the dynasties
     * Construct a working demo
     * Attempted to set up the database using firebase
