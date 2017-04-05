@@ -45,3 +45,6 @@ Our app is a strategy game app where the user would be able to choose a dynasty 
 
 # **Sprint Goals**
 [Sprint 1 Goals](https://github.com/paceuniversity/CS3892017team2/wiki/Sprint1Goals)  
+
+# **Demo and Retrospective Template**
+[Sprint 1 Demo] (https://github.com/paceuniversity/CS3892017team2/wiki/Sprint1Demo)  
