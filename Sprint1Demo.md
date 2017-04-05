@@ -3,7 +3,7 @@
 * Icon of the app
 * Video demo of the application
 * APK, link or equivalent 
-* 3-5 screenshots
+* {3-5 screenshots](https://docs.google.com/document/d/17U2vmx-3_95MsqlAAghQiOkyswKXtvaJ-pJfHTK4Dns/edit?usp=sharing)
 
 # **Retrospective**
 * Spring Goals
