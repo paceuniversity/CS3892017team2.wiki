@@ -24,5 +24,8 @@ We estimated the right velocity the problem was that we did not allocate adequat
 Dynamic interchangeable roles.
     * (in terms of process, communications …)
 
-    Status of the evolution of the product backlog: We are going at a pace to finish the product ahead of schedule and have weeks to properly test the application however the problem was that we over shot with how much work we thought we could finish in the first week
-
+    Status of the evolution of the product backlog: We are going at a pace to finish the product ahead of schedule and have weeks to properly test the application however the problem was that we overshot with how much work we thought we could finish in the first week  
+  
+Burndown Chart  
+  
+GitHub Stats Graphs
