@@ -5,7 +5,7 @@
 * APK, link or equivalent 
 * [3-5 screenshots]
 [[image/app.png]]
-
+[[image/applogo.png]]
 # **Retrospective**
 * Spring Goals
     * Predominantly research all of the dynasties
