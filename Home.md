@@ -44,4 +44,4 @@ Our app is a strategy game app where the user would be able to choose a dynasty 
 * GitHub
 
 # **Sprint Goals**
-
+* Sprint 1 Goals
