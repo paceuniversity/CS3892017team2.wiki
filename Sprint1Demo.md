@@ -3,9 +3,10 @@
 * Icon of the app
 * Video demo of the application
 * APK, link or equivalent 
-* [3-5 screenshots]
-[[image/app.png]]
-[[image/applogo.png]]
+* [3-5 screenshots]  
+[[image/applogo.png]]  
+[[image/app.png]]  
+
 # **Retrospective**
 * Spring Goals
     * Predominantly research all of the dynasties
