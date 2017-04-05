@@ -32,8 +32,9 @@ Our app is a strategy game app where the user would be able to choose a dynasty 
 [Sprint 1](https://docs.google.com/spreadsheets/d/1UV_Y10HtjJ61hHLvcY7FHpbL_0duBfL3q6bLj9mcKJQ/edit?usp=sharing)   
 * [Scrum 1](https://docs.google.com/document/d/1CnqAll_MrBnerVQ5eb0Rj6f1LAfhPQziZ82ID--lj_E/edit?usp=sharing)  
 * [Scrum 2](https://docs.google.com/document/d/1Dg1UrGuLOS2Xs9mREH3pxL2GQXNGCjYBydiQjlgauYQ/edit?usp=sharing)  
-* [Scrum 3](https://docs.google.com/document/d/12apEMXLovNqaXC-SiZSfgICNmorxcL-PDcJuSp3jYsU/edit?usp=sharing)  
-* [Retrospective](https://docs.google.com/document/d/1-Zcq_R-U_1e35Ig-W5qqcCrCkZqAVnNx9b66vRs3KEk/edit?usp=sharing)
+* [Scrum 3](https://docs.google.com/document/d/12apEMXLovNqaXC-SiZSfgICNmorxcL-PDcJuSp3jYsU/edit?usp=sharing)   
+* [Sprint 1 Goals](https://github.com/paceuniversity/CS3892017team2/wiki/Sprint1Goals)
+* [Demo/Retrospective](https://github.com/paceuniversity/CS3892017team2/wiki/Sprint1Demo)
 # **Process Description**  
 # **Communications**  
 * Text Messages  
@@ -42,9 +43,3 @@ Our app is a strategy game app where the user would be able to choose a dynasty 
 # **Tools**  
 * Android Studio  
 * GitHub
-
-# **Sprint Goals**
-[Sprint 1 Goals](https://github.com/paceuniversity/CS3892017team2/wiki/Sprint1Goals)  
-
-# **Demo and Retrospective Template**
-[Sprint 1 Demo](https://github.com/paceuniversity/CS3892017team2/wiki/Sprint1Demo)  
