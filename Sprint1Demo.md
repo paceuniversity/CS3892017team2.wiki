@@ -24,6 +24,8 @@ We estimated the right velocity the problem was that we did not allocate adequat
 Dynamic interchangeable roles.
    * Status of the evolution of the product backlog: We are going at a pace to finish the product ahead of schedule and have weeks to properly test the application however the problem was that we overshot with how much work we thought we could finish in the first week  
   
-Burndown Chart  
+### Burndown Chart  
 [[images/Burndown.jpg]]  
-GitHub Stats Graphs
+### GitHub Stats Graph  
+[[images/githubgraph.jpg]]
+Remy had trouble pushing to GitHub because it kept saying he was denied access for some reason.
