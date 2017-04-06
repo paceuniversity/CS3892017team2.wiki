@@ -28,4 +28,3 @@ Dynamic interchangeable roles.
 [[images/Burndown.jpg]]  
 ### GitHub Stats Graph  
 [[images/githubgraph.jpg]]
-Remy had trouble pushing to GitHub because it kept saying he was denied access for some reason.
