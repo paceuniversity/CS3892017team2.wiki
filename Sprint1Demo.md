@@ -3,7 +3,8 @@
 [[image/applogo.png]] 
 * Video demo of the application  
   * [Video Demo](https://youtu.be/6OPadGknaes)
-* APK, link or equivalent 
+* APK, link or equivalent      
+[APK](https://drive.google.com/file/d/0B63X9ycfJPLdLUh3b0ZTTG12QnM/view?usp=sharing)
 * [3-5 screenshots]  
  
 [[image/app.png]]  
