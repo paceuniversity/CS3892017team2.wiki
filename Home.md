@@ -29,14 +29,13 @@ Our app is a strategy game app where the user would be able to choose a dynasty 
 # **Content**   
 [Content](https://github.com/paceuniversity/CS3892017team2/wiki/Content)  
 # **Sprint 1/2/3**   
-[Sprint 1](https://docs.google.com/spreadsheets/d/1UV_Y10HtjJ61hHLvcY7FHpbL_0duBfL3q6bLj9mcKJQ/edit?usp=sharing)   
+[Sprint 1](https://github.com/paceuniversity/CS3892017team2/wiki/Sprint1Goals)   
 * [Scrum 1](https://docs.google.com/document/d/1CnqAll_MrBnerVQ5eb0Rj6f1LAfhPQziZ82ID--lj_E/edit?usp=sharing)  
 * [Scrum 2](https://docs.google.com/document/d/1Dg1UrGuLOS2Xs9mREH3pxL2GQXNGCjYBydiQjlgauYQ/edit?usp=sharing)  
 * [Scrum 3](https://docs.google.com/document/d/12apEMXLovNqaXC-SiZSfgICNmorxcL-PDcJuSp3jYsU/edit?usp=sharing)   
-* [Sprint 1 Goals](https://github.com/paceuniversity/CS3892017team2/wiki/Sprint1Goals)
 * [Demo/Retrospective](https://github.com/paceuniversity/CS3892017team2/wiki/Sprint1Demo)   
   
-[Sprint 2](https://docs.google.com/spreadsheets/d/1O7rDu39mpPBYyjIN5RQ8lm0S2n2OV-KrnJ1t_M7-NRY/edit?usp=sharing)   
+[Sprint 2](https://github.com/paceuniversity/CS3892017team2/wiki/Sprint-2)   
 * [Scrum 4](https://docs.google.com/document/d/1AZCWH5VoDJMY6aHllaSYV40K6xLN1CSRvjrmqHsMsNM/edit?usp=sharing)
 # **Process Description**  
 # **Communications**  
