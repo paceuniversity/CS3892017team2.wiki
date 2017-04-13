@@ -33,7 +33,7 @@ Our app is a strategy game app where the user would be able to choose a dynasty 
 * [Scrum 1](https://docs.google.com/document/d/1CnqAll_MrBnerVQ5eb0Rj6f1LAfhPQziZ82ID--lj_E/edit?usp=sharing)  
 * [Scrum 2](https://docs.google.com/document/d/1Dg1UrGuLOS2Xs9mREH3pxL2GQXNGCjYBydiQjlgauYQ/edit?usp=sharing)  
 * [Scrum 3](https://docs.google.com/document/d/12apEMXLovNqaXC-SiZSfgICNmorxcL-PDcJuSp3jYsU/edit?usp=sharing)   
-* [Demo/Retrospective](https://github.com/paceuniversity/CS3892017team2/wiki/Sprint1Demo)   
+* [Demo/Retrospective](https://github.com/paceuniversity/CS3892017team2/wiki/Sprint_1_Demo)   
   
 [Sprint 2](https://github.com/paceuniversity/CS3892017team2/wiki/Sprint-2)   
 * [Scrum 4](https://docs.google.com/document/d/1AZCWH5VoDJMY6aHllaSYV40K6xLN1CSRvjrmqHsMsNM/edit?usp=sharing)  
