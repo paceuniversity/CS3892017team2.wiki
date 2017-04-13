@@ -45,4 +45,6 @@ Our app is a strategy game app where the user would be able to choose a dynasty 
 * Skype
 # **Tools**  
 * Android Studio  
-* GitHub
+* GitHub  
+* Firebase  
+* Google Docs
