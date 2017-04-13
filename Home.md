@@ -1,14 +1,14 @@
-# **App Name**  
-
+# **App Name**    
+Faxian China
 # **Team** 
 
-Shirley Zhang  
+Shirley Zhang - Developer/Content Manager
 email: sz66380n@pace.edu  
-Remy Aubrun  
+Remy Aubrun  - Developer
 email: ra30273n@pace.edu  
-Faisal Nematt  
+Faisal Nematt  - Product Owner/Scrum Master
 email: fn61770n@pace.edu   
-Michael Drinkwater  
+Michael Drinkwater - Graphics/Developer
 email: md91788n@pace.edu    
 
 # **Description**  
