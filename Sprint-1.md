@@ -1,4 +1,5 @@
-Velocity 37 
+Total Number of Stories: 8
+
 * US14 – Han Dynasty History Research – 4hrs – Shirley 
 * US14 – History Research for Qin Dynasty – 3hrs – Michael 
 * US6, US7 – Database for Coin System and Population – 5hrs – ALL
@@ -11,4 +12,6 @@ Velocity 37
 * US5 – Map Links – 3hrs – Shirley
 * US5 – Map Pictures – 3hrs – Michael / Shirley 
 * US3 – Screen Overview/Timeline – 3hrs –  Michael / Shirley 
+
+Velocity 37 
 
