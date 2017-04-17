@@ -2,13 +2,13 @@
 Faxian China
 # **Team** 
 
-Shirley Zhang - Developer/Content Manager  
+Shirley Zhang - Developer
 email: sz66380n@pace.edu  
 Remy Aubrun  - Developer/Tester  
 email: ra30273n@pace.edu  
 Faisal Nematt  - Product Owner/Scrum Master  
 email: fn61770n@pace.edu   
-Michael Drinkwater - Graphics/Developer  
+Michael Drinkwater - Graphics/Content Manager  
 email: md91788n@pace.edu    
 
 # **Description**  
