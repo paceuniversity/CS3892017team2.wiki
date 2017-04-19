@@ -5,7 +5,8 @@
 Video Demo
 * APK, link or equivalent  
 APK
-* [3-5 screenshots]
+* [3-5 screenshots]  
+
 * Sprint Goals:
    * Set up a battle system’s game logic.  
    * Have a demo ready for all our issues.  
