@@ -2,7 +2,7 @@
 * Icon of the app       
 [[image/applogo.png]] 
 * Video demo of the application  
-Video Demo
+[Video Demo](https://youtu.be/XrlLq2xy9YI)
 * APK, link or equivalent  
 [APK](https://drive.google.com/file/d/0B63X9ycfJPLdZ2tpU3BrMWNkcTQ/view?usp=sharing)
 * [3-5 screenshots]  
