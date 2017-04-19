@@ -26,5 +26,5 @@ APK
   * Meeting on a regular basis, staying in touch with text messages and constantly working out problems together as a team.
 * Status of the evolution of the product backlog:
   * We are proceeding at a rate slightly slower than we were expecting, however, we are expected to finish ahead of the due date, we have had to cut out some things to stay at that rate, which we are bringing back if time permits. 
-## Burndown Chart ##
+## Burndown Chart ##  
 [[images/burndown1.jpg]]
