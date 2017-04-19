@@ -27,3 +27,4 @@ APK
 * Status of the evolution of the product backlog:
   * We are proceeding at a rate slightly slower than we were expecting, however, we are expected to finish ahead of the due date, we have had to cut out some things to stay at that rate, which we are bringing back if time permits. 
 ## Burndown Chart ##  
+[[images/chart.jpg]]
