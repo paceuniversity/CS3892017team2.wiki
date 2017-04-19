@@ -1,7 +1,9 @@
 ## Demo
-* Video demo of the application
+* Icon of the app       
+[[image/applogo.png]] 
+* Video demo of the application  
 Video Demo
-* APK, link or equivalent
+* APK, link or equivalent  
 APK
 * [3-5 screenshots]
 * Sprint Goals:
