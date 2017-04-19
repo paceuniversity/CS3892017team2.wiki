@@ -7,6 +7,7 @@ Video Demo
 APK
 * [3-5 screenshots]  
 [[images/spring2images.png]]
+[[images/firebase.png]]
 * Sprint Goals:
    * Set up a battle system’s game logic.  
    * Have a demo ready for all our issues.  
@@ -26,4 +27,4 @@ APK
 * Status of the evolution of the product backlog:
   * We are proceeding at a rate slightly slower than we were expecting, however, we are expected to finish ahead of the due date, we have had to cut out some things to stay at that rate, which we are bringing back if time permits. 
 ## Burndown Chart ##
-[[images/burndown.jpg]]
+[[images/burndown1.jpg]]
