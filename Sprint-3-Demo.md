@@ -1,3 +1,7 @@
+## Demo
+* [Video link](https://youtu.be/8mgmAqwV_eg)  
+* Apk Link  
+* Screenshots
 ### Sprint Goals:  
 * Get the gameplay ready
 * Get the game moving more smoothly
