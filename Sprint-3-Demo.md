@@ -2,6 +2,7 @@
 * [Video link](https://youtu.be/8mgmAqwV_eg)  
 * Apk Link  
 * Screenshots
+[[images/screenshots3.jpg]]
 ### Sprint Goals:  
 * Get the gameplay ready
 * Get the game moving more smoothly
@@ -23,8 +24,5 @@
   * Staying very well contacted, keeping our team attitude and our spirits high
 ### Status of the evolution of the product backlog:
 * The backlog at this point needs to catch up with our progress, keeping track of it has been too difficult with a number of things we need to get done however it is necessary for our progress
-* [3-5 screenshots]  
-[[images/screenshots3.jpg]]
-
 ## Burndown Chart 
 [[images/burndownsprint3.jpg]]
