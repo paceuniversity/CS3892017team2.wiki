@@ -1,16 +1,18 @@
-•	Sprint Goals:
+**•	Sprint Goals:**
+
 o	Get the game play ready
 o	Get the game moving more smoothly
 o	Get the firebase connected to the app with specific parameters and ranges 
 o	Get the app not to crash 
 o	Test the app 
-•	Number of stories planned versus implemented:
+**•	Number of stories planned versus implemented:**
 o	We had an over whelming amount of things to do yet we managed to get the things we wanted to get done, done 
-•	Planned versus actual velocity:
+**•	Planned versus actual velocity:**
 o	Everything takes longer than you initially think it is going to take, even if you over estimate, the trick for us was just to put max velocity on everything and just put in as many man hours as possible on it to solve it, when the problem got to hard we moved on to the next and came back to it with clear heads and usually got it done in a lot less time.
 
 Sprint Retrospective Written Summary:
-•	What should the team start doing?
+**•	What should the team start doing?**
+
 o	Planning our sleep schedules around the project so there is someone that is working on it at any given point in the day
 •	What should the team stop doing?
 o	All nighters, under estimating the problems and being overzealous with what we think we can do with our limited skill set
