@@ -3,8 +3,6 @@
 [[image/applogo.png]] 
 * Video demo of the application  
 [Video Demo](https://youtu.be/8mgmAqwV_eg)
-* APK, link or equivalent  
-[APK]
 * [3-5 screenshots]   
 ### Sprint Goals:  
 * Get the gameplay ready
