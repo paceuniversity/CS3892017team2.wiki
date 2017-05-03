@@ -1,9 +1,3 @@
-## Demo
-* Icon of the app       
-[[image/applogo.png]] 
-* Video demo of the application  
-[Video Demo](https://youtu.be/8mgmAqwV_eg)
-* [3-5 screenshots]   
 ### Sprint Goals:  
 * Get the gameplay ready
 * Get the game moving more smoothly
