@@ -45,7 +45,7 @@ Our app is a strategy game app where the user would be able to choose a dynasty 
 * [Scrum 7](https://docs.google.com/document/d/1ZiOJGZLtJr9pBp9P71rD5W3tieZy4GsT-ro578ZPir8/edit?usp=sharing)
 * [Scrum 8](https://docs.google.com/document/d/1ZcTVdBjj-Lma__10Z44V-cVUJ_VNTVK6UWusbvJ7qoI/edit?usp=sharing)
 * [Scrum 9](https://docs.google.com/document/d/1AOBHt8Edd2nmsAXMz63L9HKVG-y484IE1pcHreeQsAE/edit?usp=sharing)
-* [([Demo/Retrospective ](https://github.com/paceuniversity/CS3892017team2/wiki/Demo-Retrospectives))  
+* [Demo/Retrospective ](https://github.com/paceuniversity/CS3892017team2/wiki/Demo-Retrospectives)  
 # **Process Description**  
 # **Communications**  
 * Text Messages  
