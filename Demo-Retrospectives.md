@@ -35,3 +35,5 @@ o	Staying very well contacted, keeping our team attitude and our spirits high
 **•	Status of the evolution of the product backlog:**
 
 o	The backlog at this point needs to catch up with our progress, keeping track of it has been too difficult with the amount of things we need to get done however it is necessary for our progress
+## Burndown Chart ##  
+[[images/burndownsprint3.jpg]]
