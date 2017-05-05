@@ -1,6 +1,7 @@
 ## Demo
 * [Video link](https://youtu.be/8mgmAqwV_eg)  
-* Apk Link  
+* Apk Link, or equivalent 
+[APK](https://drive.google.com/file/d/0B63X9ycfJPLda0lPaTlyN2w5cnc/view?usp=sharing)
 * Screenshots
 [[images/screenshots3.jpg]]
 ### Sprint Goals:  
