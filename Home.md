@@ -52,9 +52,11 @@ Our app is a strategy game app where the user goes back in time into a dynasty w
 # **Communications**  
 * Text Messages  
 * Slack  
-* Skype
+* Skype   
+* Email
 # **Tools**  
 * Android Studio  
-* GitHub  
+* GitHub   
+* Photoshop
 * Firebase  
 * Google Docs
