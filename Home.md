@@ -14,8 +14,6 @@ email: md91788n@pace.edu
 # **Description**  
 
 Our app is a strategy game app where the user goes back in time into a dynasty where they have the ability to build an army, based on the technology available at the time. There would be an in-game economy where you would be able to buy and train troops for missions to progress within the game. The game would include minimal static visuals to improve users' experience.
-
-A strategy
   
 # **Idea Proposal**    
 
@@ -48,7 +46,9 @@ A strategy
 * [Scrum 8](https://docs.google.com/document/d/1ZcTVdBjj-Lma__10Z44V-cVUJ_VNTVK6UWusbvJ7qoI/edit?usp=sharing)
 * [Scrum 9](https://docs.google.com/document/d/1AOBHt8Edd2nmsAXMz63L9HKVG-y484IE1pcHreeQsAE/edit?usp=sharing)
 * [Demo/Retrospective ](https://github.com/paceuniversity/CS3892017team2/wiki/Sprint-3-Demo)  
-# **Process Description**  
+# **Process Description** 
+# **Presentation**
+[Presentation](https://docs.google.com/presentation/d/1OAVBh-RgT3pLtQ4BYqewEHRAEicFCA_a7GcpMp4kjNo/edit?usp=sharing) 
 # **Communications**  
 * Text Messages  
 * Slack  
