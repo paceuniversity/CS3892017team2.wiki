@@ -1,6 +1,7 @@
 # **App Name**    
-Faxian China  
-[APK](https://drive.google.com/file/d/0B63X9ycfJPLdUWNyX3M3ZXVUREU/view)
+Faxian China   
+[APK](https://drive.google.com/file/d/0B63X9ycfJPLdUWNyX3M3ZXVUREU/view)  
+[[images/Team2Poster.png]]
 # **Team** 
 
 Shirley Zhang - Developer/Content Manager  
